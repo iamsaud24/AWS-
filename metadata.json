@@ -1,0 +1,6 @@
+{
+  "name": "Alloy Wheel Works — 3D Automotive Restoration Studio",
+  "description": "Interactive 3D showroom and restoration studio for Alloy Wheel Works, specializing in CNC Diamond Cut finishing, dent & bend straightening, curb rash repair, and certified refurbished alloy wheels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
